@@ -1027,6 +1027,7 @@ to successfully design systems architecture.
 * [opendbc](https://github.com/commaai/opendbc) - The project to democratize access to the decoder ring of your car.
 * [libuavcan](https://github.com/UAVCAN/libuavcan) - An open lightweight protocol designed for reliable communication in aerospace and robotic applications over robust vehicular networks such as CAN bus.
 * [python-can](https://github.com/hardbyte/python-can) - The can package provides controller area network support for Python developers.
+* [python-can-cansub](https://github.com/CSS-Electronics/python-can-cansub) - python-can plugin for the CSS Electronics CANsub USB and Ethernet CAN interfaces.
 * [CANopenNode](https://github.com/CANopenNode/CANopenNode) - The internationally standardized (EN 50325-4) (CiA301) CAN-based higher-layer protocol for embedded control system.
 * [python-udsoncan](https://github.com/pylessard/python-udsoncan) - Python implementation of UDS (ISO-14229) standard.
 * [uds-c](https://github.com/openxc/uds-c) - Unified Diagnostics Service (UDS) and OBD-II (On Board Diagnostics for Vehicles) C Library.
