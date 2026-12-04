@@ -889,6 +889,7 @@ to successfully design systems architecture.
 ## Operation System
 ### Monitoring
 * [rosmon](https://github.com/xqms/rosmon) - ROS node launcher & monitoring daemon.
+* [Robot Monitor](https://github.com/PhysicalFleet/robot_monitor) - Zero-config ROS 2 health monitor and web dashboard that maps every node to its process, measures every topic and explains faults such as QoS mismatches and stalled sensors with a fix.
 * [multimaster_fkie](https://github.com/fkie/multimaster_fkie) - GUI-based management environment that is very useful to manage ROS-launch configurations and control running nodes.
 * [collectd](https://github.com/collectd/collectd/) - A small daemon which collects system information periodically and provides mechanisms to store and monitor the values in a variety of ways.
 * [lnav](http://lnav.org/) - An enhanced log file viewer that takes advantage of any semantic information that can be gleaned from the files being viewed, such as timestamps and log levels.
