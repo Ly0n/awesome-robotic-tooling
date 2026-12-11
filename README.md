@@ -71,6 +71,7 @@ Your contribution is necessary to keep this list alive, increase the quality and
 <!--toc_end-->
 
 ## Communication and Coordination
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 * [Agile Development](https://agilemanifesto.org/) - Manifesto for Agile Software Development.
 * [Gitflow](https://github.com/nvie/gitflow) - Makes parallel development very easy, by isolating new development from finished work.
 * [DeepL](https://github.com/uinput/deeplator) - An online translator that outperforms Google, Microsoft and Facebook.
