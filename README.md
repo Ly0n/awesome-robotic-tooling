@@ -271,6 +271,7 @@ to successfully design systems architecture.
 * [osrf_testing_tools_cpp](https://github.com/osrf/osrf_testing_tools_cpp) - Contains testing tools for C++, and is used in OSRF projects.
 * [code_coverage](https://github.com/mikeferguson/code_coverage) - ROS package to run coverage testing.
 * [action-ros-ci](https://github.com/ros-tooling/action-ros-ci) - GitHub Action to build and test ROS 2 packages using colcon.
+* [howsure](https://github.com/elanklatif-boop/howsure) - Puts confidence ranges on robot success rates and checks whether a new policy version got worse, better, or can't be told apart yet.
 
 ### Lint and Format
 * [action-ros-lint](https://github.com/ros-tooling/action-ros-lint) - GitHub action to run linters on ROS 2 packages.
