@@ -340,6 +340,7 @@ to successfully design systems architecture.
 
 
 ## Simulation
+* [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser robotics simulation workbench powered by MuJoCo 4.2.0 WASM and Rapier3D with 74 official Menagerie robots, closed-loop controllers (PID/LQR/MPC/ADRC/Impedance), URDF/MJCF/SDF inspection, and 3-tier tasks.
 * [AI2-THOR](https://github.com/allenai/ai2thor) - Python framework with a Unity backend providing interaction, navigation, and manipulation support for household based robotic agents, consisting of 200+ of custom scenes, 1500+ custom annotated objects, and 200+ actions.
 * [Drake](https://github.com/RobotLocomotion/drake) - Drake aims to simulate even very complex dynamics of robots.
 * [Webots](https://github.com/cyberbotics/webots) - Webots is an open source robot simulator compatible (among others) with [ROS](http://wiki.ros.org/webots_ros) and [ROS2](http://wiki.ros.org/webots_ros2).
